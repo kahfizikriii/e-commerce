@@ -1,4 +1,3 @@
-import React, { useState, useCallback } from 'react';
 import { useAuth } from '../hooks/useAuth';
 
 interface NavbarProps {
