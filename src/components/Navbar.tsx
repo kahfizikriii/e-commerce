@@ -18,7 +18,7 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPath }) => {
               className="text-2xl font-bold flex items-center gap-2 cursor-pointer hover:scale-105 transition-transform"
             >
               <span className="text-3xl">🛍</span>
-              ShopZone
+              Jekri Market
             </h1>
             <div className="hidden md:flex gap-4">
               <button
